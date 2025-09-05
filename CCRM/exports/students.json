@@ -1,0 +1,12 @@
+[ {
+  "id" : 1001,
+  "fullName" : {
+    "first" : "Ria",
+    "last" : "Sharma"
+  },
+  "email" : "Ria@college.edu",
+  "active" : true,
+  "createdAt" : "2025-09-05T23:01:24.4178646",
+  "regNo" : "24BCE1001",
+  "joinedOn" : "2025-09-05"
+} ]

@@ -1,0 +1,33 @@
+package edu.ccrm.domain;
+
+/**
+ * Enum for grades with associated grade points.
+ * Includes a helper method to convert marks -> Grade.
+ */
+public enum Grade {
+    S(10), A(9), B(8), C(7), D(6), E(5), F(0);
+
+    private final int points;
+
+    Grade(int points) {
+        this.points = points;
+    }
+
+    public int getPoints() {
+        return points;
+    }
+
+    /**
+     * Utility method: determine Grade from raw marks.
+     */
+    public static Grade fromMarks(double marks) {
+        if (marks >= 90) return S;
+        if (marks >= 80) return A;
+        if (marks >= 70) return B;
+        if (marks >= 60) return C;
+        if (marks >= 50) return D;
+        if (marks >= 40) return E;
+        return F;
+    }
+}
+
